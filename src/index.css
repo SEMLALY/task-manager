@@ -1,0 +1,19 @@
+﻿:root {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+}
+
+input,
+button {
+  font: inherit;
+}
+
+input:not([type='checkbox']),
+button {
+  padding: 0.35rem 0.55rem;
+}
